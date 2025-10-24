@@ -13,84 +13,14 @@
     <header>
            
       
-<div id="loading">
-<div class="loading-content">
-  <img src="https://i.ibb.co/TqLG4DRV/image.png" alt="image" border="0"">
-  <h2>loading・・・</h2>
-</div>
-</div>
-<script>
-window.addEventListener('load',function(){
-  const element = document.querySelector('#loading')
-  element.classList.add('loadEnd');
-});
-</script>
-<style>
-#loading{
-  transition: all 1s;
-  background-color: #ffffff;
-  position:fixed;
-  z-index: 999;
-  inset: 0;
-  display: grid;
-  place-items:center;            
-}
 
-#loading img{
-  width: 40%;
-  animation: slide 4s linear infinite;
-  position: relative;
-}
-
-.loading-content{
-  width: 100vw;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-@keyframes slide {
-  0% {
-      transform: translateX(-100%);
-  }
-  100%{
-      transform: translateX(200%);
-  }
-}
-
-#loading h2 {
-  animation:fadeIn 5s linear infinite;
-  position:relative;
-  
-}
-
-@keyframes fadeIn{
-  0% {opacity: 0}
-  50% {opacity : 1}
-  100% {opacity: 0}
-
-}
-
-
-.loadEnd{
-opacity: 0;
-visibility: hidden;
-}
-
-
-
-
-
-
-
-</style>
 
 <h1><img src="https://i.ibb.co/Wv8X3LVh/1.png" alt="IMG-5451" width="100px" height="100px">
     クールシェアシェアたからづか2025<br>  スタンプラリー</h1>
     <h2>アンケートに<br>ご協力お願いいたします🙇</h2>
     <form onsubmit="disableButton(this)"
       id="userForm1"
-      action="https://script.google.com/macros/s/AKfycbz9jcMeRA_Gnc9xNg_FlZ3aTpOrMxIt_cPiffTtclP96GJD3GIh9NbXNe2eyuvbWzGT/exec"
+      action="https://script.google.com/macros/s/AKfycbwN4lA3yx7d1MN80scqHZyyTzkH3lToz9ZsWjpZv_tJpVfuBKxegIKxSF9yh-Ci2TKM/exec"
       method="post"
     >
     
